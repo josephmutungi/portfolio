@@ -5,7 +5,7 @@ export default function robots() {
       allow: "/",
       disallow: ["/api/"],
     },
-    sitemap: "https://novastackdigital.co.ke/sitemap.xml",
-    host: "https://novastackdigital.co.ke",
+    sitemap: "https://www.jmmlabs.tech/sitemap.xml",
+    host: "https://www.jmmlabs.tech",
   };
 }

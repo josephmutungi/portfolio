@@ -3,37 +3,37 @@ import { projects } from "./projects/projectsData";
 export default function sitemap() {
   const staticPages = [
     {
-      url: "https://novastackdigital.co.ke",
+      url: "https://www.jmmlabs.tech",
       lastModified: new Date(),
     },
     {
-      url: "https://novastackdigital.co.ke/about",
+      url: "https://www.jmmlabs.tech/about",
       lastModified: new Date(),
     },
     {
-      url: "https://novastackdigital.co.ke/projects",
+      url: "https://www.jmmlabs.tech/projects",
       lastModified: new Date(),
     },
     {
-      url: "https://novastackdigital.co.ke/contact",
+      url: "https://www.jmmlabs.tech/contact",
       lastModified: new Date(),
     },
     {
-      url: "https://novastackdigital.co.ke/services",
+      url: "https://www.jmmlabs.tech/services",
       lastModified: new Date(),
     },
     {
-      url: "https://novastackdigital.co.ke/pricing",
+      url: "https://www.jmmlabs.tech/pricing",
       lastModified: new Date(),
     },
     {
-      url: "https://novastackdigital.co.ke/terms",
+      url: "https://www.jmmlabs.tech/terms",
       lastModified: new Date(),
     },
   ];
 
   const projectPages = projects.map((project) => ({
-    url: `https://novastackdigital.co.ke/projects/${project.id}`,
+    url: `https://www.jmmlabs.tech/projects/${project.id}`,
     lastModified: new Date(),
   }));
 

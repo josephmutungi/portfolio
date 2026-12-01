@@ -38,12 +38,12 @@ export const metadata = {
     "M-Pesa integration Kenya",
     "JMMLabs",
   ],
-  metadataBase: new URL("https://novastackdigital.co.ke"),
+  metadataBase: new URL("https://www.jmmlabs.tech"),
   openGraph: {
     title: "JMM Labs | Web Design & Software Development in Nairobi",
     description:
       "Nairobi based web design and software development studio building business websites, custom web apps, e-commerce and M-Pesa integrations.",
-    url: "https://novastackdigital.co.ke",
+    url: "https://www.jmmlabs.tech",
     siteName: "JMM Labs",
     images: [
       {
@@ -94,8 +94,8 @@ export default function RootLayout({ children }) {
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "Jmmlabs",
-              url: "https://novastackdigital.co.ke",
-              logo: "https://novastackdigital.co.ke/jmm-labs-icon.svg",
+              url: "https://www.jmmlabs.tech",
+              logo: "https://www.jmmlabs.tech/jmm-labs-icon.svg",
               sameAs: ["https://github.com/josephmutungi"],
               address: {
                 "@type": "PostalAddress",

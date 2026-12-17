@@ -5,7 +5,7 @@ export const metadata = {
   description:
     "Review JMM Labs service terms, project payment milestones, service scope, and paid IT partner listing information.",
   alternates: {
-    canonical: "https://novastackdigital.co.ke/terms",
+    canonical: "https://www.jmmlabs.tech/terms",
   },
 };
 

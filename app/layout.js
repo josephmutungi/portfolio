@@ -19,30 +19,22 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: "JMM Labs | Web Design & Software Development in Nairobi",
+    default: "JMM Labs | Web Design, Web Development & Custom Software",
     template: "%s | JMM Labs",
   },
   description:
-    "Nairobi based web design and software development studio building business websites, custom web apps, e-commerce and M-Pesa integrations for growing businesses in Kenya.",
+    "JMM Labs is a web design and software development studio creating business websites, ecommerce stores and custom web applications for clients worldwide.",
   keywords: [
-    "web development company Kenya",
-    "software development Nairobi",
-    "web design Nairobi",
-    "website design company Kenya",
-    "custom web application development Kenya",
-    "ecommerce website development Kenya",
-    "Next.js developers Kenya",
-    "M-Pesa Daraja API integration",
-    "technical SEO services Kenya",
-    "website maintenance Nairobi",
-    "M-Pesa integration Kenya",
-    "JMMLabs",
+    "web design agency", "website design and development", "web development company",
+    "custom software development", "custom web application development",
+    "ecommerce website development", "website redesign", "SEO services",
+    "website maintenance", "M-Pesa integration", "JMMLabs",
   ],
   metadataBase: new URL("https://www.jmmlabs.tech"),
   openGraph: {
-    title: "JMM Labs | Web Design & Software Development in Nairobi",
+    title: "JMM Labs | Web Design, Web Development & Custom Software",
     description:
-      "Nairobi based web design and software development studio building business websites, custom web apps, e-commerce and M-Pesa integrations.",
+      "Web design, ecommerce and custom software for businesses worldwide. Remote delivery with clear scope and practical support.",
     url: "https://www.jmmlabs.tech",
     siteName: "JMM Labs",
     images: [
@@ -53,14 +45,14 @@ export const metadata = {
         alt: "Jmmlabs",
       },
     ],
-    locale: "en_KE",
+    locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "JMM Labs | Web Design & Software Development in Nairobi",
+    title: "JMM Labs | Web Design, Web Development & Custom Software",
     description:
-      "Business websites, custom web apps, e-commerce and M-Pesa integrations from a Nairobi based digital studio.",
+      "Business websites, ecommerce stores and custom web applications for businesses worldwide.",
     images: ["/hero.png"],
   },
   robots: {
@@ -102,7 +94,7 @@ export default function RootLayout({ children }) {
                 addressCountry: "KE",
               },
               description:
-                "Nairobi based web design and software development studio building business websites, custom web apps, e-commerce and M-Pesa integrations.",
+                "Web design and software development studio building business websites, custom web apps, ecommerce and payment integrations for clients worldwide.",
             }),
           }}
         />

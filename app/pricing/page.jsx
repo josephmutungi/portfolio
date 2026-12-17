@@ -101,6 +101,37 @@ const carePlans = [
   },
 ];
 
+const additionalServices = [
+  {
+    name: "Landing Page Design",
+    price: "From KES 30,000",
+    priceNote: "one-time project fee",
+    description: "A focused, mobile-friendly landing page designed to explain one offer and encourage enquiries or sign-ups.",
+    features: ["One custom-designed responsive page", "Contact form or call-to-action setup", "Page title, meta description and basic SEO", "Deployment and handover"],
+  },
+  {
+    name: "Google Business Profile Setup",
+    price: "From KES 7,500",
+    priceNote: "per business profile",
+    description: "Setup or tidy-up of your Google Business Profile so customers can find accurate business information on Google Search and Maps.",
+    features: ["Profile setup or existing profile review", "Business details and category configuration", "Guidance on photos, services and business description", "Verification support where available"],
+  },
+  {
+    name: "Operating System Installation",
+    price: "From KES 4,000",
+    priceNote: "per computer; license not included",
+    description: "Installation and initial setup of a supported Windows or Linux operating system on compatible hardware.",
+    features: ["OS installation and essential setup", "Drivers and available system updates", "Hardware compatibility check before work", "Valid software license supplied separately where required"],
+  },
+  {
+    name: "Technology Consultation",
+    price: "From KES 5,000",
+    priceNote: "per 60-minute session",
+    description: "Practical guidance on websites, software choices, system architecture, SEO priorities or your next technology project.",
+    features: ["Remote consultation session", "Discuss your goals and current setup", "Prioritized recommendations and next steps", "Implementation and written reports quoted separately"],
+  },
+];
+
 const faqs = [
   {
     question: "Is monthly maintenance required?",
@@ -224,16 +255,15 @@ export default function PricingPage() {
       <header className="border-b border-slate-200 bg-white px-5 py-14 sm:px-8 sm:py-20">
         <div className="mx-auto max-w-4xl text-center">
           <p className="inline-flex items-center rounded-full border border-teal-100 bg-teal-50 px-3.5 py-2 text-xs font-bold uppercase tracking-[0.16em] text-teal-800">
-            Straightforward project pricing
+            Website design & development pricing
           </p>
           <h1 className="mt-5 text-4xl font-black leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
-            Clear scope. Fair fees.{" "}
-            <span className="text-teal-700">No surprise retainers.</span>
+            Know what your website or software project will cost.
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg">
-            Pay for the work your project needs. Every quote spells out the
-            deliverables, payment milestones, and any optional ongoing care
-            before you commit.
+            Compare starting prices for business websites, custom web applications
+            and ongoing website maintenance. We work remotely with clients worldwide;
+            every proposal confirms scope, currency, payment milestones and optional care.
           </p>
         </div>
       </header>
@@ -245,11 +275,49 @@ export default function PricingPage() {
           ))}
         </div>
         <p className="mt-5 text-center text-xs leading-5 text-slate-500">
-          Prices are starting points in KES. Hosting, domain names, licenses,
-          third-party fees, and out-of-scope requests are quoted separately.
-          For international projects, currency and payment costs are confirmed
-          in the proposal.
+          Published starting prices are in KES. International clients can request
+          a quote in their preferred currency; the proposal confirms the exchange
+          rate, payment method and any processing costs. Hosting, domains, licenses
+          and third-party fees are quoted separately.
         </p>
+      </section>
+
+      <section className="border-y border-slate-200 bg-white px-5 py-12 sm:px-8 sm:py-16 lg:px-10">
+        <div className="mx-auto max-w-7xl">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-teal-700">One-off services</p>
+            <h2 className="mt-2 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">
+              Landing pages, business setup &amp; IT support
+            </h2>
+            <p className="mt-3 text-sm leading-6 text-slate-600 sm:text-base">
+              Clear starting prices for focused jobs. Final pricing depends on your requirements, location and any third-party costs.
+            </p>
+          </div>
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            {additionalServices.map((service) => (
+              <article key={service.name} className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+                <h3 className="text-lg font-bold text-slate-950">{service.name}</h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">{service.description}</p>
+                <p className="mt-5 text-2xl font-black tracking-tight text-teal-800">{service.price}</p>
+                <p className="mt-1 text-xs font-medium text-slate-500">{service.priceNote}</p>
+                <ul className="mt-5 space-y-2 border-t border-slate-200 pt-4">
+                  {service.features.map((feature) => (
+                    <li key={feature} className="flex items-start gap-2 text-xs leading-5 text-slate-700">
+                      <Check size={14} className="mt-0.5 shrink-0 text-teal-700" />
+                      {feature}
+                    </li>
+                  ))}
+                </ul>
+                <a href={quoteLink(service)} target="_blank" rel="noopener noreferrer" className="group mt-auto inline-flex items-center justify-center gap-2 pt-6 text-sm font-bold text-teal-800 hover:text-teal-950">
+                  Ask about this service <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
+                </a>
+              </article>
+            ))}
+          </div>
+          <p className="mt-5 text-center text-xs leading-5 text-slate-500">
+            Prices shown in KES. International clients can request a quote in their preferred currency. Google profile verification is controlled by Google and cannot be guaranteed.
+          </p>
+        </div>
       </section>
 
       <section className="px-5 pb-8 sm:px-8 lg:px-10">

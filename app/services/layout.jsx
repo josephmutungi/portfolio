@@ -1,18 +1,14 @@
 export const metadata = {
-  title: "Web Development, Business IT & Computer Services",
+  title: "Web Design, Web Development & SEO Services",
   description:
-    "Explore JMM Labs services: custom websites and software, SEO, business profile setup, operating system installation, and paid IT partner listings.",
+    "Explore JMM Labs web design, website development, ecommerce, custom software, SEO and ongoing website maintenance services for businesses worldwide.",
   keywords: [
-    "web development services Nairobi",
-    "website design company Kenya",
-    "custom software development Kenya",
-    "M-Pesa API integration Kenya",
-    "ecommerce website development Kenya",
-    "technical SEO services Nairobi",
-    "website maintenance Kenya",
+    "web design services", "web development services", "custom software development",
+    "ecommerce development", "SEO services", "website maintenance",
+    "M-Pesa API integration", "business website design",
   ],
   alternates: {
-    canonical: "https://novastackdigital.co.ke/services",
+    canonical: "https://www.jmmlabs.tech/services",
   },
 };
 

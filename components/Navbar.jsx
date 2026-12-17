@@ -44,7 +44,7 @@ export default function Navbar() {
             href="/"
             aria-label="JMM Labs home"
             onClick={() => setIsOpen(false)}
-            className="theme-logo-surface shrink-0 rounded-xl bg-white px-2.5 py-1.5 transition-opacity hover:opacity-80"
+            className="shrink-0 rounded-xl px-2.5 py-1.5 transition-opacity hover:opacity-80"
           >
             <BrandLogo />
           </Link>

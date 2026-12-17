@@ -1,9 +1,9 @@
 export const metadata = {
   title: "About JMM Labs",
   description:
-    "Meet JMM Labs, a Nairobi-based digital technology team building websites, software, and practical IT solutions for local and international businesses.",
+    "Meet JMM Labs, a digital technology team building websites and custom software for businesses in Kenya and around the world.",
   alternates: {
-    canonical: "https://novastackdigital.co.ke/about",
+    canonical: "https://www.jmmlabs.tech/about",
   },
 };
 

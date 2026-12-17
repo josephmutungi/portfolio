@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
     title: project.title,
     description: project.description,
     alternates: {
-      canonical: `https://novastackdigital.co.ke/projects/${project.id}`,
+      canonical: `https://www.jmmlabs.tech/projects/${project.id}`,
     },
     openGraph: {
       title: `${project.title} | JMM Labs`,

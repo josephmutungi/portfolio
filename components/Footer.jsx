@@ -27,12 +27,12 @@ export default function Footer() {
       <div className="relative mx-auto max-w-7xl px-5 pb-6 pt-14 sm:px-8 sm:pt-16 lg:px-10">
         <div className="grid gap-12 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_0.8fr_0.8fr_1fr] lg:gap-10">
           <div>
-            <Link href="/" aria-label="JMM Labs home" className="theme-logo-surface inline-flex rounded-lg bg-white px-3 py-2.5">
+            <Link href="/" aria-label="JMM Labs home" className="inline-flex rounded-lg px-3 py-2.5">
               <BrandLogo />
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-6 text-slate-300">
-              Nairobi web design and software development for businesses ready
-              to make their next digital move.
+              Web design and software development for businesses worldwide,
+              delivered remotely by a team based in Nairobi, Kenya.
             </p>
             <div className="mt-6 flex items-center gap-2.5">
               <SocialLink href="https://github.com/josephmutungi" label="JMM Labs on GitHub">

@@ -3,7 +3,7 @@ export const metadata = {
   description:
     "Explore JMM Labs web application, search optimization, and digital design projects.",
   alternates: {
-    canonical: "https://novastackdigital.co.ke/projects",
+    canonical: "https://www.jmmlabs.tech/projects",
   },
 };
 

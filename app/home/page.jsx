@@ -3,29 +3,23 @@ import Testimonials from "@/components/Testimonials";
 import { HomeAbout, HomeServices } from "@/components/HomeSections";
 
 export const metadata = {
-  title: "Web Design & Software Development in Nairobi",
+  title: "Web Design & Development Agency | Custom Software | JMM Labs",
   description:
-    "Need a business website or custom web app? JMM Labs is a Nairobi web design and software development studio for growing businesses across Kenya.",
+    "Need a business website, ecommerce store or custom web application? JMM Labs designs and builds digital products for businesses worldwide.",
   keywords: [
-    "web development company Kenya",
-    "software development Nairobi",
-    "web design Nairobi",
-    "website development Kenya",
-    "custom web application development Kenya",
-    "ecommerce website design Nairobi",
-    "M-Pesa Daraja integration Kenya",
-    "technical SEO services Nairobi",
-    "website maintenance Kenya",
+    "web design agency", "website development company", "custom software development",
+    "custom web application development", "ecommerce website development",
+    "business website design", "website redesign", "SEO services", "M-Pesa integration",
     "JMMLabs",
   ],
   authors: [{ name: "JMMLabs Team" }],
   creator: "JMMLabs",
   publisher: "JMMLabs",
   openGraph: {
-    title: "Web Design & Software Development in Nairobi | JMM Labs",
+    title: "Web Design & Development Agency | JMM Labs",
     description:
-      "Business websites, custom web apps, e-commerce and M-Pesa integrations for growing businesses across Kenya.",
-    url: "https://novastackdigital.co.ke",
+      "Business websites, custom web apps, ecommerce and payment integrations for businesses worldwide.",
+    url: "https://www.jmmlabs.tech",
     siteName: "JMMLabs",
     images: [
       {
@@ -35,18 +29,18 @@ export const metadata = {
         alt: "JMMLabs digital product and software development",
       },
     ],
-    locale: "en_KE",
+    locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web Design & Software Development in Nairobi | JMM Labs",
+    title: "Web Design & Development Agency | JMM Labs",
     description:
-      "Business websites, custom web apps, e-commerce and M-Pesa integrations for growing businesses across Kenya.",
+      "Business websites, custom web apps and ecommerce for businesses worldwide.",
     images: ["/hero.png"],
   },
   alternates: {
-    canonical: "https://novastackdigital.co.ke",
+    canonical: "https://www.jmmlabs.tech",
   },
 };
 
@@ -64,8 +58,8 @@ export default function HomePage() {
             "@context": "https://schema.org",
             "@type": "ProfessionalService",
             name: "JMMLabs",
-            image: "https://novastackdigital.co.ke/jmm-labs-icon.svg",
-            url: "https://novastackdigital.co.ke",
+            image: "https://www.jmmlabs.tech/jmm-labs-icon.svg",
+            url: "https://www.jmmlabs.tech",
             telephone: "+254758133905",
             address: {
               "@type": "PostalAddress",

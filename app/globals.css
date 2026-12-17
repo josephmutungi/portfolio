@@ -37,6 +37,12 @@ html.dark .bg-white,
 html.dark .bg-white\/90,
 html.dark .bg-white\/95 { background-color: #111b2b !important; }
 html.dark .theme-logo-surface { background-color: #fff !important; }
+.brand-mark-bg { fill: #10213d; }
+.brand-mark { fill: #f8fafc; }
+html.dark .brand-mark-bg { fill: #f8fafc; }
+html.dark .brand-mark { fill: #10213d; }
+html.dark .brand-wordmark { color: #edf3fb !important; }
+html.dark .brand-caption { color: #a9b7ca !important; }
 html.dark .bg-slate-50,
 html.dark .bg-slate-50\/70 { background-color: #0e1726 !important; }
 html.dark .bg-slate-100 { background-color: #1a2638 !important; }

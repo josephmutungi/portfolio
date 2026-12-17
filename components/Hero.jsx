@@ -26,7 +26,7 @@ export default function HeroSection() {
         >
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-teal-100 bg-teal-50/80 px-3.5 py-2 text-xs font-bold uppercase tracking-[0.14em] text-teal-800 sm:text-sm">
             <span className="h-2 w-2 rounded-full bg-teal-600" />
-            Nairobi web studio · Working across Kenya
+            Remote web design & development · Worldwide
           </div>
 
           <h1 className="max-w-3xl text-[2.7rem] font-black leading-[1.07] tracking-[-0.045em] text-slate-950 sm:text-6xl lg:text-[4.35rem]">
@@ -37,9 +37,9 @@ export default function HeroSection() {
           </h1>
           <p className="mt-6 max-w-xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
             We design and build fast business websites, custom web apps,
-            e-commerce experiences, and M-Pesa integrations. Based in Nairobi,
-            JMM Labs helps ambitious teams across Kenya turn digital plans into
-            useful products.
+            ecommerce experiences, and payment integrations. JMM Labs works
+            remotely with ambitious teams worldwide to turn digital plans into
+            useful products, with local expertise in Nairobi and Kenya.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
